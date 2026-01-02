@@ -1,0 +1,5 @@
+{
+  "name": "Project - Grey Scientific Labs",
+  "description": "A feature-rich product management dashboard built with React and Tailwind CSS, featuring real-time search, grid/list views, pagination, and a complete CRUD interface for managing inventory in-memory.",
+  "requestFramePermissions": []
+}
